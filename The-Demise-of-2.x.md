@@ -8,6 +8,7 @@ After much failure, only getting 45 seconds per frame, I thought there HAD to be
 After figuring out that the reason my sprite wasn't showing up was because of something to do with ncurses, I decided to run a quick test:
 * has_colors() returned true
 * can_change_colors() returned false
+
 That was the smoking gun that proved ncurses was the problem.
 
 # Chapter 3: 3.x: NYOOOM! 
