@@ -13,3 +13,5 @@ That was the smoking gun that proved ncurses was the problem.
 
 # Chapter 3: 3.x: NYOOOM! 
 Shortly after, we started floundering around trying to find a solution, until we arrived at what we have today: 3.0.7 >= 1 frame per second. 
+
+LAST EDITED 27 NOV 2025
